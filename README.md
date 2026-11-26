@@ -10,9 +10,9 @@
 | --- | --- | --- |
 | 系统提示词 | `system/message` 事件 | 完整系统提示词，默认收起 |
 | 指令文件 | `agent-instructions` 注入 | AGENTS.md 等文件的路径与 set/update 动作，可展开注入原文 |
-| 技能 | `skill-catalog` / `skill-invocation` | 可用技能列表（名称 + 描述） |
-| 工具 | `request/header` 的 `tools` | 工具名 + 描述，默认收起 |
-| 运行环境 | `snapshot` 形式注入 | 工作目录、沙箱、审批策略、时间等 |
+| 技能 | `skill-catalog` / `skill-invocation` | 可用技能列表（名称 + 描述），支持搜索过滤 |
+| 工具 | `request/header` 的 `tools` | 工具名 + 描述；只分「系统工具 / MCP 工具」两大类（MCP 按 `mcp__` 前缀识别，其余都算系统工具），支持顶部搜索框按名称过滤 |
+| 运行环境 | `snapshot` 形式注入 | 工作目录、沙箱、审批策略、时间等，支持搜索过滤 |
 | 其它注入 | notice / relay / recall | 其它上下文注入 |
 
 ## 逐块 AI 翻译
